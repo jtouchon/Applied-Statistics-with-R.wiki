@@ -1,0 +1,1 @@
+Ha!  There is no assignment at the end of Chapter 2.  :) 
