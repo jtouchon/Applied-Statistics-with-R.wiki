@@ -34,7 +34,15 @@ hourglass treefrogs (the species pictured on the cover of the book),
 which we will abbreviate “HGTF”, red-eyed treefrogs, which will be
 “RETF”, and Rosenberg’s gladiator frog, or “GLDF”.
 
-**ADD PHOTOS OF THE THREE SPECIES**
+<div class="figure">
+
+<img src="https://github.com/jtouchon/Applied-Statistics-with-R/blob/master/Treefrog_collage_small.png" alt="Three beautiful treefrogs from Central America. Photos by Justin Touchon." width="100%" />
+<p class="caption">
+Three beautiful treefrogs from Central America. Photos by Justin
+Touchon.
+</p>
+    
+</div>
 
 In order to make our factor, we can combine the functions **rep()** and
 **c()**. Each species abbreviation is repeated 10 times, and those
@@ -97,28 +105,28 @@ dietB<-c(rnorm(n=10, mean=20, sd=1), rnorm(n=10, mean=35, sd=1), rnorm(n=10, mea
 control
 ```
 
-    ##  [1] 20.17443 20.02090 21.14763 19.99478 21.73200 18.92953 20.82161 18.99261
-    ##  [9] 20.72873 19.68664 34.56549 35.02984 33.65618 36.18147 34.71558 34.55194
-    ## [17] 35.34544 33.35104 35.16094 36.24489 34.22293 36.19469 35.32442 34.86937
-    ## [25] 34.92551 34.67136 35.11028 34.19481 34.91127 36.27236
+    ##  [1] 19.36886 20.30410 19.59616 18.84679 19.85636 19.66399 19.28138 19.66268
+    ##  [9] 20.26739 19.59236 34.09966 35.97409 34.72731 34.22270 33.72508 35.05375
+    ## [17] 36.63770 35.61648 35.92626 36.58228 33.56128 33.94041 35.48072 35.64967
+    ## [25] 35.48198 35.30177 36.43902 35.43321 34.69697 35.09598
 
 ``` r
 dietA
 ```
 
-    ##  [1] 19.09213 20.83385 19.19284 19.94042 21.67629 20.51184 19.07907 19.76733
-    ##  [9] 20.05211 20.43736 42.29968 43.06605 44.82587 42.40482 44.45472 44.74996
-    ## [17] 45.36806 44.58523 44.33072 44.28197 35.79729 35.59719 35.57811 33.89621
-    ## [25] 34.83084 35.02663 35.07970 34.91181 33.77382 33.96186
+    ##  [1] 22.76725 19.56477 17.78819 22.21105 21.29635 20.76063 18.11092 18.93406
+    ##  [9] 19.24611 19.86906 46.43693 47.47193 47.62666 46.44623 44.93318 46.40193
+    ## [17] 44.50653 43.84873 44.89711 45.20338 35.04895 35.28896 35.32795 34.31560
+    ## [25] 34.35393 34.66298 36.15109 34.69683 36.56437 35.71103
 
 ``` r
 dietB
 ```
 
-    ##  [1] 20.89480 19.76709 21.24921 20.31466 19.04726 21.51374 19.57992 19.74502
-    ##  [9] 18.49013 17.91113 37.35305 33.98273 33.70523 35.42741 34.35397 33.73277
-    ## [17] 35.13324 34.47162 35.05560 32.58315 51.18535 49.81602 50.22432 50.15823
-    ## [25] 49.51805 50.42307 49.45128 49.25580 50.24656 49.14009
+    ##  [1] 19.79134 19.31878 19.81408 20.85179 18.65275 20.25175 21.70913 20.04325
+    ##  [9] 20.00092 19.29106 35.49950 35.27609 35.61221 35.67295 35.31574 36.20073
+    ## [17] 36.86884 35.90400 35.73951 34.42973 48.45875 49.68041 47.50246 49.55723
+    ## [25] 50.37731 48.94015 50.09736 48.89057 50.37282 50.42478
 
 Okay, now we have our four vectors. It’s time to combine them into a
 data frame using the function **data.frame()**. Remember to assign your
@@ -130,36 +138,36 @@ tad_data
 ```
 
     ##    species  control    dietA    dietB
-    ## 1     HGTF 20.17443 19.09213 20.89480
-    ## 2     HGTF 20.02090 20.83385 19.76709
-    ## 3     HGTF 21.14763 19.19284 21.24921
-    ## 4     HGTF 19.99478 19.94042 20.31466
-    ## 5     HGTF 21.73200 21.67629 19.04726
-    ## 6     HGTF 18.92953 20.51184 21.51374
-    ## 7     HGTF 20.82161 19.07907 19.57992
-    ## 8     HGTF 18.99261 19.76733 19.74502
-    ## 9     HGTF 20.72873 20.05211 18.49013
-    ## 10    HGTF 19.68664 20.43736 17.91113
-    ## 11    RETF 34.56549 42.29968 37.35305
-    ## 12    RETF 35.02984 43.06605 33.98273
-    ## 13    RETF 33.65618 44.82587 33.70523
-    ## 14    RETF 36.18147 42.40482 35.42741
-    ## 15    RETF 34.71558 44.45472 34.35397
-    ## 16    RETF 34.55194 44.74996 33.73277
-    ## 17    RETF 35.34544 45.36806 35.13324
-    ## 18    RETF 33.35104 44.58523 34.47162
-    ## 19    RETF 35.16094 44.33072 35.05560
-    ## 20    RETF 36.24489 44.28197 32.58315
-    ## 21    GLDF 34.22293 35.79729 51.18535
-    ## 22    GLDF 36.19469 35.59719 49.81602
-    ## 23    GLDF 35.32442 35.57811 50.22432
-    ## 24    GLDF 34.86937 33.89621 50.15823
-    ## 25    GLDF 34.92551 34.83084 49.51805
-    ## 26    GLDF 34.67136 35.02663 50.42307
-    ## 27    GLDF 35.11028 35.07970 49.45128
-    ## 28    GLDF 34.19481 34.91181 49.25580
-    ## 29    GLDF 34.91127 33.77382 50.24656
-    ## 30    GLDF 36.27236 33.96186 49.14009
+    ## 1     HGTF 19.36886 22.76725 19.79134
+    ## 2     HGTF 20.30410 19.56477 19.31878
+    ## 3     HGTF 19.59616 17.78819 19.81408
+    ## 4     HGTF 18.84679 22.21105 20.85179
+    ## 5     HGTF 19.85636 21.29635 18.65275
+    ## 6     HGTF 19.66399 20.76063 20.25175
+    ## 7     HGTF 19.28138 18.11092 21.70913
+    ## 8     HGTF 19.66268 18.93406 20.04325
+    ## 9     HGTF 20.26739 19.24611 20.00092
+    ## 10    HGTF 19.59236 19.86906 19.29106
+    ## 11    RETF 34.09966 46.43693 35.49950
+    ## 12    RETF 35.97409 47.47193 35.27609
+    ## 13    RETF 34.72731 47.62666 35.61221
+    ## 14    RETF 34.22270 46.44623 35.67295
+    ## 15    RETF 33.72508 44.93318 35.31574
+    ## 16    RETF 35.05375 46.40193 36.20073
+    ## 17    RETF 36.63770 44.50653 36.86884
+    ## 18    RETF 35.61648 43.84873 35.90400
+    ## 19    RETF 35.92626 44.89711 35.73951
+    ## 20    RETF 36.58228 45.20338 34.42973
+    ## 21    GLDF 33.56128 35.04895 48.45875
+    ## 22    GLDF 33.94041 35.28896 49.68041
+    ## 23    GLDF 35.48072 35.32795 47.50246
+    ## 24    GLDF 35.64967 34.31560 49.55723
+    ## 25    GLDF 35.48198 34.35393 50.37731
+    ## 26    GLDF 35.30177 34.66298 48.94015
+    ## 27    GLDF 36.43902 36.15109 50.09736
+    ## 28    GLDF 35.43321 34.69683 48.89057
+    ## 29    GLDF 34.69697 36.56437 50.37282
+    ## 30    GLDF 35.09598 35.71103 50.42478
 
 Hooray, you did it! As discussed earlier, you could choose anything to
 be your categories (e.g., strains of mice in a study, brands of cereal
@@ -192,7 +200,7 @@ we can type the following:
 hist(tad_data$control)
 ```
 
-![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
+![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
 
 If you do that, you might get something very unhelpful, like I have
 here. In a function like **hist()**, R is going to try to choose a set
@@ -205,7 +213,7 @@ like.
 hist(tad_data$control, breaks=20)
 ```
 
-![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
+![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-7-1.png)<!-- -->
 
 We can see a cluster of data representing our smallest species and a
 larger cluster o values representing the two larger species. You should
@@ -219,7 +227,7 @@ whatever you want. (hint: type **colors()** in the console)
 hist(tad_data$control, breaks=20, xlab="Sizes of hypothetical tadpoles (mm)", col="seagreen")
 ```
 
-![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-7-1.png)<!-- -->
+![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-8-1.png)<!-- -->
 
 There are lots of other ways to dress up a figure. Play around with
 changing the title with the *main==* argument, or play with the range
@@ -248,7 +256,7 @@ three bars that are each 10 high.
 plot(tad_data$species)
 ```
 
-![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-8-1.png)<!-- -->
+![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-9-1.png)<!-- -->
 
 What happens if we provide a vector of numeric values? R will plot each
 of the values in our vector on the y-axis, with the x-axis being the row
@@ -261,7 +269,7 @@ smaller than values 11–30, which correspond to the two larger species.
 plot(tad_data$control)
 ```
 
-![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-9-1.png)<!-- -->
+![](Chapter_1_answers_files/figure-gfm/unnamed-chunk-10-1.png)<!-- -->
 
 In the coming chapters we will explore what happens if you provide
 combinations of vectors as the x- and y-values, and we will begin
