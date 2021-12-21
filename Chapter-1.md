@@ -1,8 +1,3 @@
-Chapter 1 answers
-================
-Justin Touchon
-7/21/2021
-
 This page provides sample answers to the assignment at the end of
 Chapter 1 of Applied Statistics with R: A Practical Guide for the Life
 Sciences by Justin Touchon. Since the assignment is very open-ended,
